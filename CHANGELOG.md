@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.8](https://github.com/chrj/vanguard/compare/v0.1.7...v0.1.8) (2026-12-11)
+
+
+### Bug Fixes
+
+* build with Go 1.27.5 ([#42](https://github.com/chrj/vanguard/issues/42)) ([cdc0b77](https://github.com/chrj/vanguard/commit/cdc0b7721ef5d7e1adebf08c1dd2871148c7c167))
+
 ## [0.1.7](https://github.com/chrj/vanguard/compare/v0.1.6...v0.1.7) (2026-12-01)
 
 
